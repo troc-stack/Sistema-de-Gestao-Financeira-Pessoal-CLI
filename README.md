@@ -28,7 +28,15 @@ Além disso, permite gerar e exportar relatórios financeiros em PDF, que são s
 
 ## Como executar?
 
-Certifique-se de ter o Python instalado e execute o seguinte comando na pasta principal do projeto:
+Certifique-se de ter o Python instalado e execute os seguintes comandos na pasta principal do projeto:
+
+Instale as dependências:
+
+```bash
+pip install -r requirements.txt
+```
+
+Execute o programa:
 
 ```bash
 python -m src.__main__
